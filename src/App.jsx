@@ -347,7 +347,7 @@ const PROJECTS = [
     ],
     accent: "#C7522A",
     githubUrl: "https://github.com/samarpatil/KrishiSetu",
-    liveUrl: "https://krishi-setu-3r1z51bly-samarpatils-projects.vercel.app/",
+    liveUrl: "https://krishisetu-ahc1.onrender.com",
   },
   {
     id: 2,
